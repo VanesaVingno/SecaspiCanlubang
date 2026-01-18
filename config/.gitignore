@@ -1,0 +1,3 @@
+node_modules
+config/openai.php
+git rm --cached config/openai.php
